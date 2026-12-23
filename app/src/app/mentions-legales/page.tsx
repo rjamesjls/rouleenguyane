@@ -24,19 +24,16 @@ export default function MentionsLegalesPage() {
           Siège social : 26 rue Commandant Charcot, 18000 Bourges, France
           — exploitation commerciale en Guyane française
         </li>
-        <li>SIREN : 853 012 615</li>
+        {/* SIRET seul : ses neuf premiers chiffres sont le SIREN, une ligne
+            séparée ferait doublon. */}
         <li>SIRET : 853 012 615 00029</li>
         <li>Code APE : 70.21Z</li>
-        {/* Statut RCS volontairement absent tant qu'il n'est pas vérifié.
-            Une entreprise peut être régulièrement déclarée — ce que prouvent
-            le SIREN et le SIRET — sans être immatriculée au RCS, registre
-            réservé aux activités commerciales. Affirmer l'un ou l'autre à tort
-            est une mention légale inexacte. S'il y a immatriculation, le
-            numéro RCS EST le SIREN : 853 012 615, suivi de la ville. */}
-        <li>
-          Immatriculation au RCS : <AC>statut à confirmer — et la ville
-          d’immatriculation le cas échéant</AC>
-        </li>
+        {/* Aucune ligne RCS, volontairement. L'identification de l'éditeur est
+            assurée par le SIREN et le SIRET ci-dessus. Mentionner le RCS n'a de
+            sens que pour une activité commerciale immatriculée ; l'affirmer à
+            tort serait une mention légale inexacte. Si une immatriculation est
+            confirmée un jour, le numéro RCS est le SIREN — 853 012 615 — suivi
+            de la ville du greffe, jamais un autre numéro. */}
         <li>
           TVA : non applicable en Guyane (article 294 du Code général des impôts) ;
           franchise en base (article 293 B du CGI) selon la domiciliation fiscale
