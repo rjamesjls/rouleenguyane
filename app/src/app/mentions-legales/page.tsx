@@ -13,14 +13,18 @@ export default function MentionsLegalesPage() {
       <p>
         La plateforme <strong>ROULÉ EN GUYANE</strong> est éditée par :
       </p>
+      {/* Entreprise individuelle, et non société : il n'y a donc ni capital
+          social, ni immatriculation au RCS. Les anciennes mentions annonçaient
+          un numéro RCS qui ne correspondait à aucune immatriculation réelle. */}
       <ul>
-        <li>Dénomination sociale : <strong>JAMES LEGEND STUDIO - JLS</strong></li>
-        <li>Forme juridique : <AC>forme juridique — mention obligatoire, absente de vos autres mentions</AC></li>
-        <li>Capital social : <AC>montant — obligatoire pour une société</AC></li>
+        <li>Éditeur : <strong>Romario JAMES</strong>, entrepreneur individuel</li>
+        <li>Nom commercial : <strong>JAMES LEGEND STUDIO - JLS</strong></li>
+        <li>Forme juridique : entreprise individuelle (micro-entreprise)</li>
         <li>Siège social : 4 avenue Ya et Siong, CD 10 PK4, 97360 Mana, Guyane française</li>
-        <li>SIRET : 853 012 615 00011</li>
         <li>SIREN : 853 012 615</li>
-        <li>RCS : Cayenne 853 012 615</li>
+        <li>SIRET : <AC>numéro de l’établissement à retenir pour ROULÉ EN GUYANE</AC></li>
+        <li>Code APE : 70.21Z</li>
+        <li>Micro-entreprise non immatriculée au registre du commerce et des sociétés</li>
         <li>Numéro de TVA intracommunautaire : <AC>numéro, ou mention de non-assujettissement</AC></li>
         <li>Adresse électronique : <a href="mailto:contact@rouleenguyane.fr">contact@rouleenguyane.fr</a></li>
         <li>Téléphone : <AC>numéro</AC></li>
