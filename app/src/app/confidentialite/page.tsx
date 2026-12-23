@@ -16,7 +16,7 @@ export default function ConfidentialitePage() {
       <h2>1. Responsable de traitement</h2>
       <p>
         Le responsable du traitement est <strong>JAMES LEGEND STUDIO - JLS</strong>, dont le
-        siège social est situé 4 avenue Ya et Siong, CD 10 PK4, 97360 Mana, Guyane française.
+        siège social est situé 26 rue Commandant Charcot, 18000 Bourges, France.
       </p>
       <p>
         Contact pour toute question relative aux données personnelles :{' '}

@@ -20,12 +20,28 @@ export default function MentionsLegalesPage() {
         <li>Éditeur : <strong>Romario JAMES</strong>, entrepreneur individuel</li>
         <li>Nom commercial : <strong>JAMES LEGEND STUDIO - JLS</strong></li>
         <li>Forme juridique : entreprise individuelle (micro-entreprise)</li>
-        <li>Siège social : 4 avenue Ya et Siong, CD 10 PK4, 97360 Mana, Guyane française</li>
+        <li>
+          Siège social : 26 rue Commandant Charcot, 18000 Bourges, France
+          — exploitation commerciale en Guyane française
+        </li>
         <li>SIREN : 853 012 615</li>
-        <li>SIRET : <AC>numéro de l’établissement à retenir pour ROULÉ EN GUYANE</AC></li>
+        <li>SIRET : 853 012 615 00029</li>
         <li>Code APE : 70.21Z</li>
-        <li>Micro-entreprise non immatriculée au registre du commerce et des sociétés</li>
-        <li>Numéro de TVA intracommunautaire : <AC>numéro, ou mention de non-assujettissement</AC></li>
+        {/* Statut RCS volontairement absent tant qu'il n'est pas vérifié.
+            Une entreprise peut être régulièrement déclarée — ce que prouvent
+            le SIREN et le SIRET — sans être immatriculée au RCS, registre
+            réservé aux activités commerciales. Affirmer l'un ou l'autre à tort
+            est une mention légale inexacte. S'il y a immatriculation, le
+            numéro RCS EST le SIREN : 853 012 615, suivi de la ville. */}
+        <li>
+          Immatriculation au RCS : <AC>statut à confirmer — et la ville
+          d’immatriculation le cas échéant</AC>
+        </li>
+        <li>
+          TVA : non applicable en Guyane (article 294 du Code général des impôts) ;
+          franchise en base (article 293 B du CGI) selon la domiciliation fiscale
+          de l’éditeur
+        </li>
         <li>Adresse électronique : <a href="mailto:contact@rouleenguyane.fr">contact@rouleenguyane.fr</a></li>
         <li>Téléphone : <AC>numéro</AC></li>
       </ul>
