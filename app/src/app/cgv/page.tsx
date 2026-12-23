@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import LegalPage, { AC } from '@/components/legal/LegalPage';
 
 export const metadata: Metadata = {
-  title: 'Conditions générales de vente — JELOUE',
-  description: 'Prix, commission, paiement, annulation et remboursement sur JELOUE.',
+  title: 'Conditions générales de vente — ROULÉ EN GUYANE',
+  description: 'Prix, commission, paiement, annulation et remboursement sur ROULÉ EN GUYANE.',
 };
 
 export default function CgvPage() {
@@ -15,12 +15,12 @@ export default function CgvPage() {
     >
       <h2>1. Champ d’application</h2>
       <p>
-        Les présentes conditions régissent les prestations facturées par JELOUE, à savoir le
+        Les présentes conditions régissent les prestations facturées par ROULÉ EN GUYANE, à savoir le
         service d’intermédiation permettant de réserver et de payer une location de véhicule.
       </p>
       <p>
         Le <strong>contrat de location lui-même est conclu directement entre le locataire et
-        le loueur</strong>. JELOUE n’y est pas partie et n’en garantit pas l’exécution.
+        le loueur</strong>. ROULÉ EN GUYANE n’y est pas partie et n’en garantit pas l’exécution.
       </p>
 
       <h2>2. Prix</h2>
@@ -42,7 +42,7 @@ export default function CgvPage() {
           <tr>
             <td>Frais de service</td>
             <td>15 % du prix de la location, avec un minimum de 2 €</td>
-            <td>JELOUE</td>
+            <td>ROULÉ EN GUYANE</td>
           </tr>
           <tr>
             <td>Dépôt de garantie</td>
@@ -63,11 +63,11 @@ export default function CgvPage() {
       <h2>3. Dépôt de garantie</h2>
       <p>
         Le dépôt de garantie <strong>n’est pas inclus dans le montant payé en ligne</strong> et
-        ne fait l’objet d’aucun prélèvement par JELOUE.
+        ne fait l’objet d’aucun prélèvement par ROULÉ EN GUYANE.
       </p>
       <p>
         Il est remis directement au loueur à la prise en charge du véhicule, et restitué par
-        lui selon les modalités convenues entre les parties. JELOUE ne détient jamais ces
+        lui selon les modalités convenues entre les parties. ROULÉ EN GUYANE ne détient jamais ces
         sommes et ne peut donc ni les retenir, ni les restituer, ni arbitrer un litige les
         concernant.
       </p>
@@ -88,7 +88,7 @@ export default function CgvPage() {
         Le paiement s’effectue en ligne par carte bancaire via <strong>Stripe</strong>,
         prestataire de services de paiement. Les données de carte sont saisies directement
         sur une page sécurisée opérée par Stripe : elles ne transitent pas par les serveurs
-        de JELOUE et n’y sont jamais enregistrées.
+        de ROULÉ EN GUYANE et n’y sont jamais enregistrées.
       </p>
       <p>
         La confirmation du paiement est établie par la notification de Stripe, seule faisant
@@ -119,7 +119,7 @@ export default function CgvPage() {
       </p>
       <p>
         En cas d’annulation par le <strong>loueur</strong>, le locataire est remboursé de
-        l’intégralité des sommes versées à JELOUE, frais de service compris.
+        l’intégralité des sommes versées à ROULÉ EN GUYANE, frais de service compris.
       </p>
       <p>
         En cas d’indisponibilité du véhicule à la date convenue, le locataire peut refuser la

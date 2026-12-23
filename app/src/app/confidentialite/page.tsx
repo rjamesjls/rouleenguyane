@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import LegalPage from '@/components/legal/LegalPage';
 
 export const metadata: Metadata = {
-  title: 'Politique de confidentialité — JELOUE',
-  description: 'Données collectées par JELOUE, finalités, durées de conservation et vos droits.',
+  title: 'Politique de confidentialité — ROULÉ EN GUYANE',
+  description: 'Données collectées par ROULÉ EN GUYANE, finalités, durées de conservation et vos droits.',
 };
 
 export default function ConfidentialitePage() {
@@ -119,7 +119,7 @@ export default function ConfidentialitePage() {
           le profil public du loueur ;
         </li>
         <li>
-          au personnel habilité de JELOUE, pour l’administration du service ;
+          au personnel habilité de ROULÉ EN GUYANE, pour l’administration du service ;
         </li>
         <li>à nos sous-traitants, listés ci-dessous.</li>
       </ul>
@@ -190,7 +190,7 @@ export default function ConfidentialitePage() {
 
       <h2>7. Cookies</h2>
       <p>
-        JELOUE n’utilise <strong>aucun cookie publicitaire ni traceur d’audience tiers</strong>.
+        ROULÉ EN GUYANE n’utilise <strong>aucun cookie publicitaire ni traceur d’audience tiers</strong>.
         Seuls sont déposés les cookies strictement nécessaires au fonctionnement du service :
         maintien de votre session authentifiée et mémorisation du thème clair ou sombre.
       </p>

@@ -6,7 +6,7 @@ export default function Footer() {
     <footer className={styles.footer}>
       <div className={`container ${styles.inner}`}>
         <div className={styles.brand}>
-          <Link href="/" className={styles.logo}>🚗 JE<span>LOUE</span></Link>
+          <Link href="/" className={styles.logo}>ROULÉ <span>EN GUYANE</span></Link>
           <p className={styles.tagline}>Le véhicule qu'il te faut,<br/>quand tu en as besoin.</p>
           <p className={styles.copy}>Guyane française 🇫🇷</p>
         </div>
@@ -44,7 +44,7 @@ export default function Footer() {
       </div>
 
       <div className={`container ${styles.bottom}`}>
-        <p>© {new Date().getFullYear()} JELOUE — Tous droits réservés</p>
+        <p>© {new Date().getFullYear()} ROULÉ EN GUYANE — Tous droits réservés</p>
         <p>Fait avec ❤️ en Guyane française</p>
       </div>
     </footer>

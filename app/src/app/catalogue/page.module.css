@@ -45,12 +45,12 @@
   .layout { grid-template-columns: 1fr; }
   .filterToggle { display: flex; }
   .sidebar {
-    position: fixed; top: var(--navbar-h); left: 0; right: 0; bottom: 0;
-    z-index: 900; overflow-y: auto; border-radius: 0;
-    transform: translateX(-100%); transition: transform 0.3s ease;
-    max-width: 320px;
+    position: fixed; top: auto; left: 0; right: 0; bottom: 0;
+    z-index: 1100; overflow-y: auto; border-radius: 28px 28px 0 0;
+    transform: translateY(100%); visibility: hidden; transition: transform 0.3s ease, visibility 0.3s;
+    max-width: none; max-height: 85dvh; padding-bottom: calc(24px + env(safe-area-inset-bottom));
   }
-  .sidebarOpen { transform: translateX(0); }
+  .sidebarOpen { transform: translateY(0); visibility: visible; }
   .grid { grid-template-columns: 1fr; }
 }
 

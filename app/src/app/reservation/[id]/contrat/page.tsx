@@ -7,7 +7,7 @@ import { clausesContrat } from '@/lib/contrat';
 import BoutonImprimer from './BoutonImprimer';
 import styles from './page.module.css';
 
-export const metadata: Metadata = { title: 'Contrat de location — JELOUE' };
+export const metadata: Metadata = { title: 'Contrat de location — ROULÉ EN GUYANE' };
 
 const BUCKET = 'inspections';
 /** Les URL signées expirent : ces documents ne doivent pas devenir publics. */
@@ -189,7 +189,7 @@ export default async function ContratConsultationPage({
             <p className={styles.avisCaution}>
               🔒 Caution de <strong>{formatCurrency(Number(booking.deposit_amount))}</strong> à
               remettre directement au loueur, restituée au retour du véhicule. Elle ne transite
-              pas par JELOUE et n&apos;est pas incluse dans le total ci-dessus.
+              pas par ROULÉ EN GUYANE et n&apos;est pas incluse dans le total ci-dessus.
             </p>
           )}
         </section>

@@ -228,7 +228,7 @@ function ProfileTab({ email, profile }: { email: string; profile: Profile | null
             <p>
               Votre document d&apos;identité et votre permis de conduire sont à vérifier
               directement avec le propriétaire du véhicule, lors de la remise des clés.
-              Aucun document n&apos;est à envoyer sur JELOUE.
+              Aucun document n&apos;est à envoyer sur ROULÉ EN GUYANE.
             </p>
           </div>
           {feedback && <p className={feedback.ok ? 'form-hint' : 'form-error'}>{feedback.msg}</p>}
@@ -341,7 +341,7 @@ function BookingItem({ b, past }: { b: BookingLigne; past?: boolean }) {
         <span>{payee ? '✅ Payé' : '💵 Paiement en attente'}</span>
       </div>
       {/* Pendant du rappel affiché au loueur : la caution ne transite jamais
-          par JELOUE, le client doit donc la prévoir au moment de la remise. */}
+          par ROULÉ EN GUYANE, le client doit donc la prévoir au moment de la remise. */}
       {['confirmee', 'en_cours'].includes(b.status) && Number(b.vehicle?.deposit_amount) > 0 && (
         <p className={styles.resLoueur} style={{ marginTop: 8 }}>
           🔒 Caution de <strong>{formatCurrency(Number(b.vehicle?.deposit_amount))}</strong> à

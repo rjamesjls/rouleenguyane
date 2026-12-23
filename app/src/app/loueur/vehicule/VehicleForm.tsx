@@ -606,11 +606,11 @@ export default function VehicleForm({ vehicle }: { vehicle?: VehiculeAModifier }
                     <label className="form-label">Caution (€)</label>
                     <input type="number" className="form-input" placeholder="200" min={0}
                       value={form.deposit_amount} onChange={e => setForm({...form, deposit_amount: e.target.value})} />
-                    {/* JELOUE n'encaisse jamais la caution : pas de choix de mode,
+                    {/* ROULÉ EN GUYANE n'encaisse jamais la caution : pas de choix de mode,
                         pas de pré-autorisation carte. Le loueur la gère lui-même. */}
                     <p className="form-hint">
                       Montant indicatif affiché sur l&apos;annonce. Vous la percevez et la
-                      restituez vous-même : JELOUE ne l&apos;encaisse pas.
+                      restituez vous-même : ROULÉ EN GUYANE ne l&apos;encaisse pas.
                     </p>
                   </div>
                 </div>

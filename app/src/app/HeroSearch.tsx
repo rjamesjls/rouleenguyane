@@ -23,8 +23,9 @@ export default function HeroSearch() {
   return (
     <form onSubmit={handleSearch} className={styles.searchForm}>
       <div className={styles.searchField}>
-        <label>📍 Ville</label>
+        <label htmlFor="search-city">Votre destination</label>
         <select
+          id="search-city"
           value={search.ville}
           onChange={e => setSearch({...search, ville: e.target.value})}
           className={styles.searchSelect}
@@ -35,8 +36,9 @@ export default function HeroSearch() {
       </div>
       <div className={styles.searchDivider}/>
       <div className={styles.searchField}>
-        <label>📅 Départ</label>
+        <label htmlFor="search-start">Départ</label>
         <input
+          id="search-start"
           type="date" value={search.date_debut}
           min={new Date().toISOString().split('T')[0]}
           onChange={e => setSearch({...search, date_debut: e.target.value})}
@@ -45,8 +47,9 @@ export default function HeroSearch() {
       </div>
       <div className={styles.searchDivider}/>
       <div className={styles.searchField}>
-        <label>📅 Retour</label>
+        <label htmlFor="search-end">Retour</label>
         <input
+          id="search-end"
           type="date" value={search.date_fin}
           min={search.date_debut || new Date().toISOString().split('T')[0]}
           onChange={e => setSearch({...search, date_fin: e.target.value})}
@@ -55,8 +58,9 @@ export default function HeroSearch() {
       </div>
       <div className={styles.searchDivider}/>
       <div className={styles.searchField}>
-        <label>🚗 Catégorie</label>
+        <label htmlFor="search-category">Votre véhicule</label>
         <select
+          id="search-category"
           value={search.type}
           onChange={e => setSearch({...search, type: e.target.value})}
           className={styles.searchSelect}
@@ -68,7 +72,7 @@ export default function HeroSearch() {
         </select>
       </div>
       <button type="submit" className={`btn btn-primary ${styles.searchBtn}`}>
-        🔍 Rechercher
+        Trouver un véhicule →
       </button>
     </form>
   );

@@ -29,12 +29,12 @@ export default function Navbar() {
   const dashboardLink = profile?.role === 'admin' ? '/admin' : '/dashboard';
 
   return (
-    <header className={`${styles.navbar} ${scrolled ? styles.scrolled : ''}`}>
+    <><header className={`${styles.navbar} ${scrolled ? styles.scrolled : ''}`}>
       <div className={`container ${styles.inner}`}>
         {/* Logo */}
         <Link href="/" className={styles.logo}>
-          <span className={styles.logoIcon}>🚗</span>
-          <span className={styles.logoText}>JE<span>LOUE</span></span>
+          <span className={styles.logoIcon} aria-hidden="true">↗</span>
+          <span className={styles.logoText}>ROULÉ <span>EN GUYANE</span></span>
         </Link>
 
         {/* Nav links */}
@@ -84,7 +84,7 @@ export default function Navbar() {
                   </div>
                   <div className={styles.dropdownItems}>
                     <Link href={dashboardLink} className={styles.dropdownItem} onClick={() => setDropdownOpen(false)}>
-                      <span>📊</span> Mes réservations
+                      <span>📊</span> {profile?.role === 'admin' ? 'Administration' : 'Mes réservations'}
                     </Link>
                     <Link href="/loueur/dashboard" className={styles.dropdownItem} onClick={() => setDropdownOpen(false)}>
                       <span>🔑</span> Espace loueur
@@ -119,5 +119,15 @@ export default function Navbar() {
         </div>
       </div>
     </header>
+    <nav className={styles.bottomNav} aria-label="Navigation mobile">
+      {[
+        { href: '/catalogue', label: 'Explorer', active: pathname === '/' || pathname.startsWith('/catalogue') || pathname.startsWith('/vehicule/'), path: 'M21 21l-5-5M18 10a8 8 0 1 1-16 0 8 8 0 0 1 16 0' },
+        { href: '/dashboard', label: 'Réservations', active: pathname.startsWith('/dashboard'), path: 'M5 4h14v17H5zM8 2v4m8-4v4M5 9h14' },
+        { href: user ? '/profil' : '/auth/login', label: 'Compte', active: pathname.startsWith('/profil') || pathname.startsWith('/auth'), path: 'M20 21v-2a7 7 0 0 0-14 0v2M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0' },
+      ].map(item => <Link key={item.label} href={item.href} aria-current={item.active ? 'page' : undefined} onClick={() => { setMenuOpen(false); setDropdownOpen(false); }}>
+        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"><path d={item.path}/></svg>
+        {item.label}
+      </Link>)}
+    </nav></>
   );
 }

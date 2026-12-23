@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 import { createClient } from '@/lib/supabase/server';
 import CalendrierClient, { type PeriodeReservee } from './CalendrierClient';
 
-export const metadata: Metadata = { title: 'Disponibilités — JELOUE' };
+export const metadata: Metadata = { title: 'Disponibilités — ROULÉ EN GUYANE' };
 
 /** Réservations qui bloquent réellement le véhicule. */
 const STATUTS_BLOQUANTS = ['en_attente', 'confirmee', 'en_cours'] as const;

@@ -28,6 +28,7 @@ export default async function HomePage() {
     .limit(4);
 
   const enVedette = (vehicles ?? []) as VehiculeCarte[];
+  const heroPhoto = enVedette[0]?.vehicle_photos?.slice().sort((a, b) => a.position - b.position)[0]?.url;
 
   // Chiffres réels. Aucun compteur inventé : la barre de statistiques
   // disparaît tant qu'il n'y a rien à annoncer.
@@ -44,42 +45,27 @@ export default async function HomePage() {
     <div className="page">
       {/* HERO */}
       <section className={styles.hero}>
-        <div className={styles.heroBg}>
-          <div className={styles.heroBgCircle1}/>
-          <div className={styles.heroBgCircle2}/>
-          <div className={styles.heroBgGrid}/>
-        </div>
-
-        {/* Visuel de marque en fond, couvrant toute la section.
-            `.hero` est un conteneur flex : un enfant en flux normal se
-            placerait À CÔTÉ du contenu. Le positionnement absolu est donc
-            nécessaire pour couvrir toute la largeur.
-            `priority` car l'image est au-dessus de la ligne de flottaison. */}
-        <div className={styles.heroVisuel} aria-hidden="true">
+        {heroPhoto && <div className={styles.heroVisuel} aria-hidden="true">
           <Image
-            src="/hero-vehicules.png"
+            src={heroPhoto}
             alt=""
             fill
             priority
-            sizes="100vw"
+            sizes="(min-width: 1000px) 43vw, 1px"
             className={styles.heroVisuelImage}
           />
-          {/* Voile sombre : sans lui, le texte posé dessus serait illisible
-              sur la moitié orange comme sur la moitié noire. */}
-          <div className={styles.heroVoile} />
-        </div>
+        </div>}
 
         <div className={`container ${styles.heroContent}`}>
           <div className={`badge badge-primary ${styles.heroBadge}`}>
-            🌴 La location de véhicules entre particuliers et pros en Guyane
+            LA GUYANE, À VOTRE RYTHME
           </div>
           <h1 className={styles.heroTitle}>
-            Le véhicule qu&apos;il te faut,<br/>
-            <span className="gradient-text">quand tu en as besoin.</span>
+            Votre prochaine<br/>
+            <span className={styles.titleAccent}>escapade commence ici.</span>
           </h1>
           <p className={styles.heroSubtitle}>
-            Trouvez et réservez des voitures, 4x4, motos et utilitaires auprès de loueurs locaux
-            vérifiés partout en Guyane.
+            Pour le quotidien ou les grands départs. Trouvez le véhicule qui vous ressemble, auprès de loueurs en Guyane.
           </p>
 
           <HeroSearch />
@@ -194,7 +180,7 @@ export default async function HomePage() {
       <section className="section-sm">
         <div className="container">
           <div className={styles.sectionCenter}>
-            <h2 className={styles.sectionTitle}>Disponible partout en Guyane</h2>
+            <h2 className={styles.sectionTitle}>Où souhaitez-vous partir ?</h2>
           </div>
           <div className={styles.villesGrid}>
             {VILLES_GUYANE.map(ville => (

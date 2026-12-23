@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import LegalPage, { AC } from '@/components/legal/LegalPage';
 
 export const metadata: Metadata = {
-  title: 'Mentions légales — JELOUE',
-  description: 'Éditeur, hébergeur et informations légales de la plateforme JELOUE.',
+  title: 'Mentions légales — ROULÉ EN GUYANE',
+  description: 'Éditeur, hébergeur et informations légales de la plateforme ROULÉ EN GUYANE.',
 };
 
 export default function MentionsLegalesPage() {
@@ -11,7 +11,7 @@ export default function MentionsLegalesPage() {
     <LegalPage titre="Mentions légales" miseAJour="22 octobre 2026" chemin="/mentions-legales">
       <h2>1. Éditeur du site</h2>
       <p>
-        La plateforme <strong>JELOUE</strong> est éditée par :
+        La plateforme <strong>ROULÉ EN GUYANE</strong> est éditée par :
       </p>
       <ul>
         <li>Dénomination sociale : <strong>JAMES LEGEND STUDIO - JLS</strong></li>
@@ -49,12 +49,12 @@ export default function MentionsLegalesPage() {
 
       <h2>4. Nature du service</h2>
       <p>
-        JELOUE est une <strong>plateforme de mise en relation</strong> entre des personnes
+        ROULÉ EN GUYANE est une <strong>plateforme de mise en relation</strong> entre des personnes
         souhaitant louer un véhicule et des propriétaires — particuliers ou professionnels —
         proposant leur véhicule à la location en Guyane française.
       </p>
       <p>
-        JELOUE <strong>n’est pas propriétaire des véhicules</strong> proposés, n’est pas
+        ROULÉ EN GUYANE <strong>n’est pas propriétaire des véhicules</strong> proposés, n’est pas
         loueur, et n’est pas partie au contrat de location conclu entre le locataire et le
         propriétaire. Son rôle se limite à l’hébergement des annonces, à la mise en relation
         et à l’encaissement du paiement.

@@ -49,9 +49,9 @@ function RegisterContent() {
       <div className="container">
         <div className={styles.authCard}>
           <div className={styles.authHeader}>
-            <Link href="/" className={styles.authLogo}>🚗 JE<span>LOUE</span></Link>
+            <Link href="/" className={styles.authLogo}>ROULÉ <span>EN GUYANE</span></Link>
             <h1>Créer un compte</h1>
-            <p>Rejoignez la communauté JELOUE en Guyane</p>
+            <p>Rejoignez la communauté ROULÉ EN GUYANE en Guyane</p>
           </div>
 
           <div className={styles.roleSelector}>

@@ -285,7 +285,7 @@ export default function VehicleDetailClient({
                     <div className={`${styles.confirmRow} ${styles.confirmTotal}`}>
                       <strong>Total</strong><strong>{formatCurrency(devis.totalAmount)}</strong>
                     </div>
-                    {/* La caution n'est jamais encaissée par JELOUE : elle ne fait
+                    {/* La caution n'est jamais encaissée par ROULÉ EN GUYANE : elle ne fait
                         pas partie du total payé ici, et se règle directement avec
                         le propriétaire. Le dire explicitement évite que le client
                         croie l'avoir déjà versée. */}
@@ -293,7 +293,7 @@ export default function VehicleDetailClient({
                       <p className={styles.cautionNote}>
                         🔒 Une caution de {formatCurrency(Number(vehicle.deposit_amount))} sera
                         demandée par le propriétaire à la remise des clés. Elle n&apos;est pas
-                        incluse dans ce total et ne transite pas par JELOUE.
+                        incluse dans ce total et ne transite pas par ROULÉ EN GUYANE.
                       </p>
                     )}
                   </div>

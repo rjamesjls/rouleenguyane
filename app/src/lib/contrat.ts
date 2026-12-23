@@ -86,12 +86,12 @@ export function clausesContrat({
       titre: 'Dépôt de garantie',
       paragraphes: [
         caution > 0
-          ? `Un dépôt de garantie de ${caution.toLocaleString('fr-FR', { style: 'currency', currency: 'EUR' })} est remis directement au loueur lors de la prise en charge. Il ne transite pas par la plateforme JELOUE et n’est pas inclus dans le montant payé en ligne.`
+          ? `Un dépôt de garantie de ${caution.toLocaleString('fr-FR', { style: 'currency', currency: 'EUR' })} est remis directement au loueur lors de la prise en charge. Il ne transite pas par la plateforme ROULÉ EN GUYANE et n’est pas inclus dans le montant payé en ligne.`
           : 'Aucun dépôt de garantie n’est demandé pour cette location.',
         caution > 0
           ? 'Il est restitué au locataire au retour du véhicule, déduction faite le cas échéant des sommes dues au titre du carburant, du kilométrage supplémentaire, du nettoyage ou des dommages constatés dans l’état des lieux de retour.'
           : 'Les sommes éventuellement dues au titre du carburant, du kilométrage ou des dommages restent exigibles.',
-        'Tout litige portant sur le dépôt de garantie oppose exclusivement le loueur et le locataire. JELOUE ne détient jamais ces sommes et ne peut pas les arbitrer.',
+        'Tout litige portant sur le dépôt de garantie oppose exclusivement le loueur et le locataire. ROULÉ EN GUYANE ne détient jamais ces sommes et ne peut pas les arbitrer.',
       ],
     },
     {
@@ -112,7 +112,7 @@ export function clausesContrat({
     {
       titre: 'Rôle de la plateforme',
       paragraphes: [
-        'JELOUE est un service de mise en relation. Elle n’est ni propriétaire du véhicule, ni loueur, ni partie au présent contrat, qui est conclu directement entre le loueur et le locataire.',
+        'ROULÉ EN GUYANE est un service de mise en relation. Elle n’est ni propriétaire du véhicule, ni loueur, ni partie au présent contrat, qui est conclu directement entre le loueur et le locataire.',
         'Elle encaisse le prix de la location et perçoit ses frais de service. Elle n’intervient ni dans le dépôt de garantie, ni dans l’exécution du contrat, ni dans le règlement des litiges qui en découlent.',
       ],
     },

@@ -18,11 +18,19 @@
 
 /* Logo */
 .logo { display: flex; align-items: center; gap: 8px; text-decoration: none; }
-.logoIcon { font-size: 1.4rem; }
+.logoIcon { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 12px; background: var(--primary); color: white; font-size: 1.5rem; }
 .logoText {
   font-size: 1.25rem; font-weight: 900; letter-spacing: -0.5px; color: var(--text);
 }
-.logoText span { color: var(--primary); }
+.logoText { line-height: 1.05; white-space: nowrap; }
+.logoText span { display: block; font-size: .55rem; letter-spacing: .14em; color: var(--primary); margin-top: 5px; }
+.bottomNav { display: none; }
+@media (max-width: 768px) {
+  .bottomNav { display: flex; position: fixed; inset: auto 0 0; z-index: 950; background: var(--bg-card); border-top: 1px solid var(--border); padding: 8px 16px calc(8px + env(safe-area-inset-bottom)); }
+  .bottomNav a { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 5px; padding: 6px; min-height: 52px; font-size: .68rem; color: var(--text-secondary); }
+  .bottomNav a[aria-current] { color: var(--primary); font-weight: 700; }
+}
+@media print { .bottomNav { display: none; } }
 
 /* Nav */
 .nav { display: flex; align-items: center; gap: 4px; flex: 1; }

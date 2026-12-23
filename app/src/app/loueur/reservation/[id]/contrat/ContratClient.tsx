@@ -238,7 +238,7 @@ export default function ContratClient({
           </div>
           <p className={styles.rappel}>
             🪪 Vérifiez la pièce d&apos;identité et le permis de conduire du locataire avant de
-            signer. JELOUE ne conserve aucun document.
+            signer. ROULÉ EN GUYANE ne conserve aucun document.
           </p>
         </section>
 

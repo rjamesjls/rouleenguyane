@@ -1,26 +1,26 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
 
 :root {
-  --primary: #FF6B2B;
-  --primary-light: #FF8F5E;
-  --primary-dark: #E55520;
-  --primary-bg: rgba(255, 107, 43, 0.08);
+  --primary: #185B46;
+  --primary-light: #28765C;
+  --primary-dark: #103F31;
+  --primary-bg: rgba(24, 91, 70, 0.08);
   --secondary: #1A7A4A;
   --secondary-light: #22A663;
   --secondary-bg: rgba(26, 122, 74, 0.08);
   --accent: #F59E0B;
 
-  --bg: #FFFFFF;
-  --bg-subtle: #F8F9FB;
+  --bg: #FAFAF6;
+  --bg-subtle: #F0F2EB;
   --bg-card: #FFFFFF;
   --bg-overlay: rgba(255,255,255,0.85);
 
   --border: #E5E7EB;
   --border-strong: #D1D5DB;
 
-  --text: #111827;
-  --text-secondary: #6B7280;
-  --text-muted: #9CA3AF;
+  --text: #192D26;
+  --text-secondary: #58675F;
+  --text-muted: #69766E;
   --text-inverse: #FFFFFF;
 
   --success: #10B981;
@@ -32,7 +32,7 @@
   --shadow-sm: 0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
   --shadow: 0 4px 16px rgba(0,0,0,0.08), 0 2px 6px rgba(0,0,0,0.04);
   --shadow-lg: 0 10px 40px rgba(0,0,0,0.12), 0 4px 12px rgba(0,0,0,0.06);
-  --shadow-primary: 0 4px 20px rgba(255, 107, 43, 0.25);
+  --shadow-primary: 0 4px 16px rgba(24, 91, 70, 0.14);
 
   --radius-sm: 8px;
   --radius: 12px;
@@ -46,6 +46,8 @@
 }
 
 [data-theme="dark"] {
+  --primary: #8CD3B1;
+  --primary-dark: #28684F;
   --bg: #0C0F1A;
   --bg-subtle: #141829;
   --bg-card: #1A1F35;
@@ -56,7 +58,7 @@
 
   --text: #F1F3F9;
   --text-secondary: #9AA3BF;
-  --text-muted: #5C6585;
+  --text-muted: #A1ABC2;
   --text-inverse: #0C0F1A;
 
   --shadow-sm: 0 1px 3px rgba(0,0,0,0.3);
@@ -119,10 +121,20 @@ input, select, textarea { font-family: inherit; }
 .btn-lg { padding: 16px 32px; font-size: 1rem; border-radius: var(--radius-lg); }
 
 .btn-primary {
-  background: var(--primary); color: #fff;
+  background: #185B46; color: #fff;
   box-shadow: var(--shadow-primary);
 }
-.btn-primary:hover { background: var(--primary-dark); transform: translateY(-1px); box-shadow: 0 6px 24px rgba(255,107,43,0.35); }
+.btn-primary:hover { background: var(--primary-dark); transform: translateY(-1px); box-shadow: var(--shadow-primary); }
+
+:focus-visible { outline: 3px solid var(--primary-light); outline-offset: 4px; }
+@media (max-width: 768px) {
+  body { padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
+  input, select, textarea { font-size: 16px !important; }
+  .toast { bottom: calc(90px + env(safe-area-inset-bottom)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; }
+}
 
 .btn-secondary { background: var(--secondary); color: #fff; }
 .btn-secondary:hover { background: var(--secondary-light); transform: translateY(-1px); }

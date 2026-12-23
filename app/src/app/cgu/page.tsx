@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import LegalPage, { AC } from '@/components/legal/LegalPage';
 
 export const metadata: Metadata = {
-  title: 'Conditions générales d’utilisation — JELOUE',
-  description: 'Règles d’utilisation de la plateforme JELOUE : comptes, annonces, réservations et avis.',
+  title: 'Conditions générales d’utilisation — ROULÉ EN GUYANE',
+  description: 'Règles d’utilisation de la plateforme ROULÉ EN GUYANE : comptes, annonces, réservations et avis.',
 };
 
 export default function CguPage() {
@@ -15,14 +15,14 @@ export default function CguPage() {
     >
       <h2>1. Objet</h2>
       <p>
-        Les présentes conditions régissent l’accès et l’utilisation de la plateforme JELOUE,
-        accessible à l’adresse jeloue.fr. Toute inscription vaut acceptation sans réserve des
+        Les présentes conditions régissent l’accès et l’utilisation de la plateforme ROULÉ EN GUYANE.
+        Toute inscription vaut acceptation sans réserve des
         présentes.
       </p>
       <p>
-        JELOUE met en relation des <strong>locataires</strong> et des{' '}
+        ROULÉ EN GUYANE met en relation des <strong>locataires</strong> et des{' '}
         <strong>propriétaires de véhicules</strong> (ci-après « loueurs ») en Guyane
-        française. JELOUE n’est ni propriétaire, ni loueur, ni partie au contrat de location.
+        française. ROULÉ EN GUYANE n’est ni propriétaire, ni loueur, ni partie au contrat de location.
       </p>
 
       <h2>2. Inscription et compte</h2>
@@ -43,7 +43,7 @@ export default function CguPage() {
 
       <h2>3. Vérification des documents</h2>
       <p>
-        <strong>JELOUE n’héberge ni ne vérifie aucun document d’identité ou permis de
+        <strong>ROULÉ EN GUYANE n’héberge ni ne vérifie aucun document d’identité ou permis de
         conduire.</strong> La vérification de la pièce d’identité et de la validité du permis
         de conduire du locataire relève de la <strong>responsabilité exclusive du loueur</strong>,
         au moment de la remise des clés.
@@ -76,7 +76,7 @@ export default function CguPage() {
       </ul>
       <p>
         Le loueur maîtrise la publication de son annonce : il peut la mettre en ligne, la
-        retirer ou l’archiver à tout moment depuis son tableau de bord. JELOUE se réserve le
+        retirer ou l’archiver à tout moment depuis son tableau de bord. ROULÉ EN GUYANE se réserve le
         droit de suspendre une annonce manifestement non conforme aux présentes.
       </p>
 
@@ -88,7 +88,7 @@ export default function CguPage() {
         le cas échéant de souscrire une garantie adaptée.
       </p>
       <p>
-        <AC>préciser ici si JELOUE propose une couverture partenaire, ou indiquer clairement
+        <AC>préciser ici si ROULÉ EN GUYANE propose une couverture partenaire, ou indiquer clairement
         qu’aucune assurance n’est fournie par la plateforme</AC>
       </p>
       <p>
@@ -114,7 +114,7 @@ export default function CguPage() {
         sur l’annonce à titre informatif.
       </p>
       <p>
-        <strong>JELOUE n’encaisse, ne détient et ne restitue aucun dépôt de garantie.</strong>{' '}
+        <strong>ROULÉ EN GUYANE n’encaisse, ne détient et ne restitue aucun dépôt de garantie.</strong>{' '}
         Le dépôt est remis directement par le locataire au loueur, selon les modalités
         convenues entre eux (espèces, chèque, empreinte bancaire ou tout autre moyen), et
         restitué de la même manière.
@@ -122,7 +122,7 @@ export default function CguPage() {
       <p>
         Les conditions de constitution, de retenue et de restitution du dépôt relèvent
         exclusivement du contrat de location conclu entre le locataire et le loueur. Tout
-        litige portant sur le dépôt oppose ces deux seules parties ; JELOUE n’y est pas
+        litige portant sur le dépôt oppose ces deux seules parties ; ROULÉ EN GUYANE n’y est pas
         partie et ne dispose d’aucun moyen d’action sur les sommes concernées.
       </p>
 
@@ -134,7 +134,7 @@ export default function CguPage() {
       </p>
       <p>
         Les avis engagent leur auteur. Sont interdits les propos injurieux, diffamatoires,
-        discriminatoires, ou sans rapport avec la location concernée. JELOUE peut supprimer
+        discriminatoires, ou sans rapport avec la location concernée. ROULÉ EN GUYANE peut supprimer
         un avis contrevenant aux présentes.
       </p>
 
@@ -149,25 +149,25 @@ export default function CguPage() {
 
       <h2>10. Responsabilité</h2>
       <p>
-        JELOUE fournit un service d’intermédiation. Elle n’est pas responsable de l’état des
+        ROULÉ EN GUYANE fournit un service d’intermédiation. Elle n’est pas responsable de l’état des
         véhicules, de l’exécution du contrat de location, des dommages matériels ou corporels
         survenus pendant la location, ni des litiges entre locataire et loueur.
       </p>
       <p>
-        JELOUE met en œuvre les moyens raisonnables pour assurer la disponibilité du service,
+        ROULÉ EN GUYANE met en œuvre les moyens raisonnables pour assurer la disponibilité du service,
         sans garantie d’absence d’interruption.
       </p>
 
       <h2>11. Suspension et résiliation</h2>
       <p>
-        L’utilisateur peut fermer son compte à tout moment. JELOUE peut suspendre ou
+        L’utilisateur peut fermer son compte à tout moment. ROULÉ EN GUYANE peut suspendre ou
         supprimer un compte en cas de manquement aux présentes, après information préalable
         sauf urgence ou manquement grave.
       </p>
 
       <h2>12. Modification des conditions</h2>
       <p>
-        JELOUE peut modifier les présentes. Les utilisateurs sont informés des modifications
+        ROULÉ EN GUYANE peut modifier les présentes. Les utilisateurs sont informés des modifications
         substantielles ; l’usage continu du service vaut acceptation.
       </p>
 

@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 import { createClient } from '@/lib/supabase/server';
 import ContratClient, { type DonneesContrat } from './ContratClient';
 
-export const metadata: Metadata = { title: 'Contrat de location — JELOUE' };
+export const metadata: Metadata = { title: 'Contrat de location — ROULÉ EN GUYANE' };
 
 /**
  * Établissement du contrat et de l'état des lieux.

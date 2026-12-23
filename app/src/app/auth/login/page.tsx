@@ -28,9 +28,9 @@ function LoginContent() {
       <div className="container">
         <div className={styles.authCard}>
           <div className={styles.authHeader}>
-            <Link href="/" className={styles.authLogo}>🚗 JE<span>LOUE</span></Link>
+            <Link href="/" className={styles.authLogo}>ROULÉ <span>EN GUYANE</span></Link>
             <h1>Connexion</h1>
-            <p>Accédez à votre espace JELOUE</p>
+            <p>Accédez à votre espace ROULÉ EN GUYANE</p>
           </div>
 
           <form onSubmit={handleSubmit} className={styles.form}>
